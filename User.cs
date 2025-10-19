@@ -50,7 +50,14 @@ namespace Lab_6
                         continue;
                     }
                     char guess = input[0];
-                    //_________________________
+                //_________________________
+
+                    //Checks if user input is less than 1 character, prints error if false
+                    if (input.Length > 1)
+                    {
+                        Console.WriteLine("Skriv bara in EN bokstav!");
+                        continue;
+                    }
 
                     if (randomWord.Contains(input))
                     {
